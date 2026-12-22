@@ -1,0 +1,10 @@
+{
+  "name": "Archive+ 私人阅读室",
+  "short_name": "Archive+",
+  "description": "本地同人作品阅读与收藏管理器",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5efe5",
+  "theme_color": "#e8d9c5",
+  "lang": "zh-CN"
+}
